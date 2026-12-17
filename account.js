@@ -1,7 +1,7 @@
 // =======================================================
-// WEBSITE NAME (NICKNAME)
+// WEBSITE NAME (M7 TopUp)
 // =======================================================
-var website_name = "YASIN";
+var website_name = "M7 TopUp";
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
